@@ -1,7 +1,9 @@
 # 👋 Hi, I'm Karthikeyan S
 
 🎓 Professor | 🔆 Solar Thermal Energy Researcher | 🚀 Education & Entrepreneurship Advocate
+🌐 **[My portfolio and CV](https://karthi21c.github.io)**
 
+📚 **[GE3791 – Human Values and Ethics](https://github.com/karthi21c/GE3791-HVE)**
 ---
 
 ## 🌟 About Me
