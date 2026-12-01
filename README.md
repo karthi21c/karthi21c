@@ -30,8 +30,6 @@ I’m passionate about bridging theory with real-world practice, especially in c
 ## 📌 Featured Projects (Coming Soon)
 
 - `SolarThermal-DemoModels` – Simulations and visuals for teaching solar thermal concepts  
-- `MechanicsMadeSimple` – Visual aids and worksheets for freshers in Engineering Mechanics  
-- `StudentStartupIncubator` – Frameworks and resources to support entrepreneurial learning  
 
 ---
 
@@ -39,4 +37,4 @@ I’m passionate about bridging theory with real-world practice, especially in c
 
 I’m open to academic collaborations, clean energy projects, and educational innovations.
 
-📬 Reach out via [LinkedIn](https://www.linkedin.com) or connect on GitHub!
+📬 Reach out via [LinkedIn](https://www.linkedin.com/in/karthikeyan-sunlochana/) or connect on GitHub!
